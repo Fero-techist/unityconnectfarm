@@ -321,9 +321,7 @@ const Home = () => {
       >
         <div className="text-white text-center">
           <h1 className="text-5xl font-bold mb-4">UNITY CONNECT FARMS</h1>
-          <p className="text-lg mb-6">
-            High-impact hero using a lightweight background video.
-          </p>
+          <p className="text-lg mb-6">Direct From Farm</p>
           <a
             href="/explore"
             className="inline-block px-6 py-3 bg-white text-black rounded-lg"
