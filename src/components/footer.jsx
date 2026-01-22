@@ -96,7 +96,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold mb-4">Our Address</h4>
             <p className="text-sm text-gray-600">
-              Elemono, Igbo-oloyin <br />
+              Olulosin, along Arulogun Road, Igbo-Oloyin <br />
               Ojoo, Ibadan, Oyo State, Nigeria{" "}
             </p>
           </div>

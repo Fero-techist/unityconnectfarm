@@ -2,7 +2,9 @@ import React from "react";
 import Background from "../assets/Gemini_Generated_Image_e17tl1e17tl1e17t.png";
 import Navbar from "../components/navbar";
 import AboutSection from "../components/aboutSection";
+import HeroVideo from "../components/video";
 import LatestPosts from "../components/latestPost";
+import Daddyf from "../assets/videos/daddyf.mp4";
 import Footer from "../components/footer";
 import sideImg from "../assets/Gemini_Generated_Image_8ocor38ocor38oco (1).png";
 import Corn from "../assets/corn.png";
@@ -104,10 +106,6 @@ const Home = () => {
             to find your inner you.
           </p>
         </div>
-      </div>
-
-      <div>
-        <section className=" "></section>
       </div>
 
       <section className="bg-[#FAFAF2] py-12">
@@ -316,6 +314,24 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      <HeroVideo
+        videoSrc={Daddyf}
+        poster="/images/hero-poster.jpg"
+      >
+        <div className="text-white text-center">
+          <h1 className="text-5xl font-bold mb-4">UNITY CONNECT FARMS</h1>
+          <p className="text-lg mb-6">
+            High-impact hero using a lightweight background video.
+          </p>
+          <a
+            href="/explore"
+            className="inline-block px-6 py-3 bg-white text-black rounded-lg"
+          >
+            Explore
+          </a>
+        </div>
+      </HeroVideo>
 
       <AboutSection />
 
